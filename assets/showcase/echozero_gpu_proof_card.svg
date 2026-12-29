@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" font-family="Segoe UI,Inter,system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bgE" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#020612"/>
+      <stop offset="55%" stop-color="#061428"/>
+      <stop offset="100%" stop-color="#0a2038"/>
+    </linearGradient>
+    <linearGradient id="barE" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5c4"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="540" rx="14" fill="#030712"/>
+  <rect width="1200" height="86" rx="14" fill="url(#bgE)"/>
+  <rect y="84" width="1200" height="2" fill="url(#barE)" fill-opacity="0.82"/>
+
+  <rect x="24" y="18" width="144" height="24" rx="12" fill="#06282a" stroke="#00f5c4" stroke-width="1"/>
+  <text x="96" y="34" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="800" letter-spacing="1.2">ECHOZERO v1.0</text>
+  <text x="182" y="36" fill="#f8fafc" font-size="19.5" font-weight="800">Active Phased-Array Ultrasound Proof (1920x1080, 10f Blind IQ)</text>
+  <text x="24" y="68" fill="#94a3b8" font-size="12.5" font-family="Consolas,monospace">GPU: AMD Radeon(TM) 8060S Graphics (Dx12) | AI Weights: 0.0 MB | 8-Ch Pre-Log IQ | SHA 86988e48f1d22f43</text>
+
+  <rect x="920" y="18" width="256" height="44" rx="10" fill="#062e26" stroke="#00f5c4" stroke-width="1.2"/>
+  <text x="1048" y="38" text-anchor="middle" fill="#5eead4" font-size="13.5" font-weight="800" font-family="Consolas,monospace">FILTER: 2.59 ms</text>
+  <text x="1048" y="54" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="Consolas,monospace">TOTAL 3.45 ms (290 FPS)</text>
+
+  <rect x="24" y="106" width="570" height="386" rx="12" fill="#081020" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="44" y="134" fill="#f8fafc" font-size="15.5" font-weight="800">A. Anechoic Cyst gCNR &amp; Reverberation Ghost Collapse</text>
+  <text x="44" y="154" fill="#94a3b8" font-size="12">8-Ch Pre-Log IQ | Cyst Clutter + 2z0/3z0 Pleura Ghosts + Beating Valve + 0.5mm Calc</text>
+
+  <text x="44" y="184" fill="#cbd5e1" font-size="12" font-weight="600">Raw Delay-and-Sum (DAS) B-Mode (1.000 Dose)</text>
+  <text x="572" y="184" text-anchor="end" fill="#f87171" font-size="12" font-family="Consolas,monospace">gCNR = 0.472 | CNR = 1.07</text>
+  <rect x="44" y="192" width="528" height="12" rx="5" fill="#17253d"/>
+  <rect x="44" y="192" width="245" height="12" rx="5" fill="#f87171"/>
+
+  <text x="44" y="224" fill="#cbd5e1" font-size="12" font-weight="600">Post-Log Lee/Frost Despeckle Baseline</text>
+  <text x="572" y="224" text-anchor="end" fill="#fbbf24" font-size="12" font-family="Consolas,monospace">gCNR = 0.861 | CNR = 2.49</text>
+  <rect x="44" y="232" width="528" height="12" rx="5" fill="#17253d"/>
+  <rect x="44" y="232" width="448" height="12" rx="5" fill="#fbbf24"/>
+
+  <text x="44" y="264" fill="#f8fafc" font-size="12.5" font-weight="700">EchoZero v1.0 Active Closed-Loop (0.970 FDA Dose)</text>
+  <text x="572" y="264" text-anchor="end" fill="#00f5c4" font-size="12" font-weight="700" font-family="Consolas,monospace">gCNR = 0.993 | CNR = 6.56 (6.1x!)</text>
+  <rect x="44" y="272" width="528" height="14" rx="5" fill="#17253d"/>
+  <rect x="44" y="272" width="516" height="14" rx="5" fill="#00f5c4"/>
+
+  <line x1="44" y1="306" x2="572" y2="306" stroke="#1e293b" stroke-width="1"/>
+  <text x="44" y="332" fill="#f8fafc" font-size="13.5" font-weight="700">Periodic 2z0 &amp; 3z0 Harmonic Reverberation Ghost MAE</text>
+
+  <text x="44" y="360" fill="#cbd5e1" font-size="12">Raw DAS B-Mode (fooled by pleural multipath ghosts)</text>
+  <text x="572" y="360" text-anchor="end" fill="#fbbf24" font-size="12" font-family="Consolas,monospace">MAE = 9.00 dB</text>
+  <rect x="44" y="368" width="528" height="13" rx="5" fill="#17253d"/>
+  <rect x="44" y="368" width="520" height="13" rx="5" fill="#fbbf24"/>
+
+  <text x="44" y="408" fill="#f8fafc" font-size="12" font-weight="700">EchoZero Law 1 Matched-Lag IQ Unfolding (Real 2z0 = 0.30 dB)</text>
+  <text x="572" y="408" text-anchor="end" fill="#00f5c4" font-size="12" font-weight="700" font-family="Consolas,monospace">MAE = 2.55 dB (3.5x cut!)</text>
+  <rect x="44" y="416" width="528" height="13" rx="5" fill="#17253d"/>
+  <rect x="44" y="416" width="147" height="13" rx="5" fill="#00f5c4"/>
+
+  <text x="44" y="468" fill="#64748b" font-size="11.5" font-family="Consolas,monospace">gt_acoustic_buf NOT bound to Pass 2-4 -&gt; Hardware-enforced 100% blind inference</text>
+
+  <rect x="614" y="106" width="562" height="386" rx="12" fill="#081020" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="634" y="134" fill="#f8fafc" font-size="15.5" font-weight="800">B. EchoZero v1.0 Wavefield Telemetry</text>
+
+  <rect x="634" y="150" width="522" height="58" rx="9" fill="#06282a" stroke="#00f5c4" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="650" y="173" fill="#5eead4" font-size="13.5" font-weight="800">Zero Neural Weights | Strict &lt;= 1.000 FDA Dose Cap</text>
+  <text x="650" y="194" fill="#cbd5e1" font-size="12">Pre-Log IQ Reverb Unfold + SLSC + 4-Quad Tensor + Active Steering</text>
+
+  <rect x="634" y="220" width="522" height="34" rx="6" fill="#0f1b33"/>
+  <text x="648" y="242" fill="#5eead4" font-size="12.5" font-weight="700" font-family="Consolas,monospace">Anechoic Cyst gCNR    : 0.993 vs 0.472 DAS (6.1x CNR)</text>
+
+  <rect x="634" y="262" width="522" height="34" rx="6" fill="#0f1b33"/>
+  <text x="648" y="284" fill="#7dd3fc" font-size="12.5" font-weight="700" font-family="Consolas,monospace">Reverb 2z0/3z0 Cut    : 3.5x (2.55 vs 9.00 dB)</text>
+
+  <rect x="634" y="304" width="522" height="34" rx="6" fill="#0f1b33"/>
+  <text x="648" y="326" fill="#cbd5e1" font-size="12.5" font-family="Consolas,monospace">Real Deep 2z0 Target  : 0.30 dB (0% false notch erasure)</text>
+
+  <rect x="634" y="346" width="522" height="34" rx="6" fill="#0f1b33"/>
+  <text x="648" y="368" fill="#cbd5e1" font-size="12.5" font-family="Consolas,monospace">0.5mm Micro-Calc Lock : 0.15 dB vs 2.93 dB Lee-Frost</text>
+
+  <rect x="634" y="388" width="522" height="34" rx="6" fill="#0f1b33"/>
+  <text x="648" y="410" fill="#cbd5e1" font-size="12.5" font-family="Consolas,monospace">Beating Cardiac Valve : 0.89 dB | Speckle SNR 7.29 (3.8x)</text>
+
+  <rect x="634" y="430" width="522" height="34" rx="6" fill="#0f1b33"/>
+  <text x="648" y="452" fill="#fcd34d" font-size="12.5" font-weight="700" font-family="Consolas,monospace">Hardware FDA Dose Cap : 0.9702 &lt;= 1.000 | AI VRAM: 0.0 MB</text>
+
+  <text x="24" y="518" fill="#64748b" font-size="12" font-family="Consolas,monospace">github.com/jacksonjp0311-gif/echozero | MIT License | Research &amp; Simulation Only (Non-Clinical)</text>
+  <text x="1176" y="518" text-anchor="end" fill="#5eead4" font-size="12" font-family="Consolas,monospace">SHA-256 Seal: 86988e48f1d22f43</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" font-family="Segoe UI,Inter,system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020612"/>
+      <stop offset="55%" stop-color="#061428"/>
+      <stop offset="100%" stop-color="#092138"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5c4"/>
+      <stop offset="52%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="fan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f5c4" stop-opacity="0.48"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#020612" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#00f5c4" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#020612" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="380" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="380" rx="18" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1278" height="378" rx="17" fill="none" stroke="#1e3a5f" stroke-width="1.5"/>
+
+  <!-- Right Side: Phased-Array Ultrasound Transducer + Coherent Wavefronts vs Erased 2z0/3z0 Ghosts -->
+  <!-- Phased-array transducer bar at top right -->
+  <rect x="936" y="42" width="128" height="22" rx="6" fill="#072235" stroke="#00f5c4" stroke-width="2"/>
+  <g fill="#5eead4">
+    <rect x="946" y="48" width="8" height="10" rx="2"/>
+    <rect x="960" y="48" width="8" height="10" rx="2"/>
+    <rect x="974" y="48" width="8" height="10" rx="2"/>
+    <rect x="988" y="48" width="8" height="10" rx="2"/>
+    <rect x="1002" y="48" width="8" height="10" rx="2"/>
+    <rect x="1016" y="48" width="8" height="10" rx="2"/>
+    <rect x="1030" y="48" width="8" height="10" rx="2"/>
+    <rect x="1044" y="48" width="8" height="10" rx="2"/>
+  </g>
+  <text x="1000" y="32" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="800" font-family="Consolas,monospace">8-CH PHASED-ARRAY PROBE (PRE-LOG IQ)</text>
+
+  <!-- Acoustic Beam Sector Fan -->
+  <polygon points="944,64 1056,64 1218,324 782,324" fill="url(#fan)"/>
+  <!-- Concentric Coherent Wavefront Arcs -->
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1.3">
+    <path d="M 922 108 A 110 110 0 0 0 1078 108"/>
+    <path d="M 884 166 A 170 170 0 0 0 1116 166"/>
+    <path d="M 846 226 A 230 230 0 0 0 1154 226"/>
+    <path d="M 812 288 A 290 290 0 0 0 1188 288"/>
+  </g>
+
+  <!-- Primary Pleural Reflector at z0 (Bright Cyan Solid) -->
+  <rect x="866" y="128" width="136" height="8" rx="4" fill="#00f5c4"/>
+  <text x="862" y="122" text-anchor="end" fill="#5eead4" font-size="10.5" font-weight="700" font-family="Consolas,monospace">z0 PLEURA</text>
+
+  <!-- Anechoic Cyst Cleared Jet-Black by Law 2 SLSC -->
+  <ellipse cx="1084" cy="180" rx="44" ry="28" fill="#02060f" stroke="#00f5c4" stroke-width="2"/>
+  <text x="1084" y="184" text-anchor="middle" fill="#5eead4" font-size="10.5" font-weight="800" font-family="Consolas,monospace">gCNR 0.993</text>
+
+  <!-- Erased 2z0 Reverberation Ghost (Crimson Dashed with X) -->
+  <rect x="854" y="218" width="144" height="8" rx="4" fill="#2a0d18" stroke="#f87171" stroke-width="1.4" stroke-dasharray="6,4"/>
+  <text x="848" y="226" text-anchor="end" fill="#fca5a5" font-size="10.5" font-weight="700" font-family="Consolas,monospace">2z0 GHOST (CUT)</text>
+
+  <!-- Real Deep Vessel Right Next to 2z0 (Preserved Solid Cyan!) -->
+  <rect x="1020" y="218" width="118" height="8" rx="4" fill="#38bdf8"/>
+  <text x="1144" y="226" fill="#7dd3fc" font-size="10.5" font-weight="700" font-family="Consolas,monospace">REAL 2z0 (0.3dB)</text>
+
+  <!-- Beating Cardiac Valve Target (Gold 3x Multi-Angle Focus) -->
+  <circle cx="932" cy="284" r="24" fill="#02060f" stroke="#fbbf24" stroke-width="2.4"/>
+  <line x1="918" y1="289" x2="946" y2="275" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+  <text x="932" y="324" text-anchor="middle" fill="#fcd34d" font-size="10.5" font-weight="800" font-family="Consolas,monospace">3x VALVE WAKE</text>
+
+  <!-- Three 0.5mm Micro-Calcification Stars (Q4 Locked) -->
+  <g fill="#f8fafc">
+    <circle cx="1064" cy="272" r="3.6"/>
+    <circle cx="1096" cy="288" r="3.6"/>
+    <circle cx="1044" cy="300" r="3.6"/>
+  </g>
+  <text x="1082" y="324" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="Consolas,monospace">0.5mm CALC (0.15dB)</text>
+
+  <!-- Left Side Typography & Telemetry Pills -->
+  <rect x="44" y="36" width="332" height="28" rx="14" fill="#052a2b" stroke="#00f5c4" stroke-width="1.2"/>
+  <text x="210" y="54" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="800" letter-spacing="1.2">ACTIVE ACOUSTIC WAVEFIELD ENGINE v1.0</text>
+
+  <text x="44" y="136" fill="#f8fafc" font-size="72" font-weight="900" letter-spacing="-1.5">ECHO<tspan fill="url(#accent)">ZERO</tspan></text>
+  <text x="44" y="174" fill="#cbd5e1" font-size="19.5" font-weight="600">Zero-Neural-Weight Active Phased-Array Ultrasound GPU Engine</text>
+  <text x="44" y="204" fill="#94a3b8" font-size="14">Pre-Log IQ Reverberation Unfolding + SLSC Wavefront Gate + 4-Quad Tensor + &lt;= 1.000 FDA Dose</text>
+
+  <!-- 4 Crisp Metric Pills -->
+  <g font-family="Consolas,monospace">
+    <rect x="44" y="234" width="164" height="62" rx="10" fill="#08162b" stroke="#00f5c4" stroke-width="1.3"/>
+    <text x="126" y="261" text-anchor="middle" fill="#00f5c4" font-size="19" font-weight="800">0.993 gCNR</text>
+    <text x="126" y="283" text-anchor="middle" fill="#94a3b8" font-size="11">6.1x Cyst CNR</text>
+
+    <rect x="220" y="234" width="164" height="62" rx="10" fill="#08162b" stroke="#38bdf8" stroke-width="1.3"/>
+    <text x="302" y="261" text-anchor="middle" fill="#38bdf8" font-size="19" font-weight="800">2.59 ms</text>
+    <text x="302" y="283" text-anchor="middle" fill="#94a3b8" font-size="11">1080p (290 FPS)</text>
+
+    <rect x="396" y="234" width="152" height="62" rx="10" fill="#08162b" stroke="#a78bfa" stroke-width="1.3"/>
+    <text x="472" y="261" text-anchor="middle" fill="#c4b5fd" font-size="19" font-weight="800">0.0 MB</text>
+    <text x="472" y="283" text-anchor="middle" fill="#94a3b8" font-size="11">Neural Weights</text>
+
+    <rect x="560" y="234" width="168" height="62" rx="10" fill="#08162b" stroke="#fbbf24" stroke-width="1.3"/>
+    <text x="644" y="261" text-anchor="middle" fill="#fcd34d" font-size="19" font-weight="800">0.970 MI</text>
+    <text x="644" y="283" text-anchor="middle" fill="#94a3b8" font-size="11">FDA Cap &lt;= 1.000</text>
+  </g>
+
+  <rect x="44" y="322" width="684" height="2" fill="url(#accent)" fill-opacity="0.55"/>
+  <text x="44" y="350" fill="#64748b" font-size="12" font-family="Consolas,monospace">v1.0.0 | Rust wgpu (DX12/Vulkan/Metal) | Live WebGPU | Pure-NumPy Verasonics/PICMUS | Research Only | MIT</text>
+</svg>

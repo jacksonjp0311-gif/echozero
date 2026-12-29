@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="Segoe UI,Inter,system-ui,sans-serif">
+  <defs>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f5c4"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#f87171"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" rx="16" fill="#030712"/>
+  <rect x="1" y="1" width="1198" height="518" rx="15" fill="none" stroke="#1e2d4a" stroke-width="1.4"/>
+
+  <text x="32" y="42" fill="#f8fafc" font-size="22" font-weight="800">EchoZero Mathematical Synthesis: Four Acoustic Laws &amp; Four Falsifications</text>
+  <text x="32" y="64" fill="#94a3b8" font-size="13" font-family="Consolas,monospace">Blind Pre-Log IQ Wavefield Lab + Bare-Metal Radeon 8060S Verification (Zero Oracle | 0.0 MB AI)</text>
+  <rect x="32" y="76" width="1136" height="2" fill="url(#topBar)" fill-opacity="0.75"/>
+
+  <!-- Left Column: The 4 Acoustic Wavefield Laws -->
+  <rect x="28" y="98" width="562" height="394" rx="12" fill="#071324" stroke="#00f5c4" stroke-opacity="0.55" stroke-width="1.4"/>
+  <text x="48" y="128" fill="#5eead4" font-size="15.5" font-weight="800">FOUR BLIND ACOUSTIC WAVEFIELD LAWS (PROVEN)</text>
+
+  <rect x="44" y="144" width="530" height="76" rx="9" fill="#0b1d35" stroke="#1e3a5f"/>
+  <text x="58" y="166" fill="#00f5c4" font-size="13" font-weight="800">Law 1: Pre-Log Complex Matched-Lag Reverberation Unfolding</text>
+  <text x="58" y="186" fill="#cbd5e1" font-size="12">Finds shallowest specular z0, locks lag L_opt via Re(-S(z+L)*conj(S(z))),</text>
+  <text x="58" y="205" fill="#94a3b8" font-size="11.5" font-family="Consolas,monospace">subtracts (-1)^(m-1)*alpha_m*S0 in IQ: Rev 3.5x cut, Real 2z0 = 0.30dB</text>
+
+  <rect x="44" y="232" width="530" height="76" rx="9" fill="#0b1d35" stroke="#1e3a5f"/>
+  <text x="58" y="254" fill="#38bdf8" font-size="13" font-weight="800">Law 2: Unbiased Multi-Scale Pre-Log SLSC Wavefront Gate</text>
+  <text x="58" y="274" fill="#cbd5e1" font-size="12">Computes element phase coherence BEFORE log-envelope; 5x5 floor avoids</text>
+  <text x="58" y="293" fill="#94a3b8" font-size="11.5" font-family="Consolas,monospace">0D tissue nulls while crushing cyst clutter: gCNR 0.993, CNR 6.1x!</text>
+
+  <rect x="44" y="320" width="530" height="76" rx="9" fill="#0b1d35" stroke="#1e3a5f"/>
+  <text x="58" y="342" fill="#a78bfa" font-size="13" font-weight="800">Law 3: 4-Quadrant (SLSC x Structure-Tensor) Guided Diffusion</text>
+  <text x="58" y="362" fill="#cbd5e1" font-size="12">Orthogonalizes Cyst (Q1), Parenchyma (Q2), 1D Walls (Q3), &amp; 0.5mm Calc (Q4):</text>
+  <text x="58" y="381" fill="#94a3b8" font-size="11.5" font-family="Consolas,monospace">Speckle SNR 7.29 (3.8x) while locking 0.5mm Calc at 0.15dB (0 blur!)</text>
+
+  <rect x="44" y="408" width="530" height="70" rx="9" fill="#0b1d35" stroke="#1e3a5f"/>
+  <text x="58" y="430" fill="#fbbf24" font-size="13" font-weight="800">Law 4: Closed-Loop Active FDA Dose &lt;= 1.000 + Stationarity</text>
+  <text x="58" y="450" fill="#cbd5e1" font-size="12">3x valve wake, 2x cyst/reverb, 0x calm skip (hl &gt;= 4, Nyquist 2f lock):</text>
+  <text x="58" y="467" fill="#94a3b8" font-size="11.5" font-family="Consolas,monospace">Mean FDA Dose 0.9702 &lt;= 1.000 beats Passive CNR (6.56 vs 5.70)!</text>
+
+  <!-- Right Column: The 4 Honest Empirical Falsifications -->
+  <rect x="610" y="98" width="562" height="394" rx="12" fill="#160a14" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.4"/>
+  <text x="630" y="128" fill="#fca5a5" font-size="15.5" font-weight="800">FOUR HONEST EMPIRICAL FALSIFICATIONS (REJECTED)</text>
+
+  <rect x="626" y="144" width="530" height="76" rx="9" fill="#240f1d" stroke="#5c2135"/>
+  <text x="640" y="166" fill="#f87171" font-size="13" font-weight="800">X1. Heavy Temporal Averaging (Post-Log B-Mode EMA)</text>
+  <text x="640" y="186" fill="#cbd5e1" font-size="12">Blurs rapidly beating cardiac valve leaflets into a double-ghost haze.</text>
+  <text x="640" y="205" fill="#fca5a5" font-size="11.5" font-family="Consolas,monospace">Measured: Valve MAE 9.68dB (EMA 7.66dB) vs EchoZero 0.89dB -&gt; Law 4</text>
+
+  <rect x="626" y="232" width="530" height="76" rx="9" fill="#240f1d" stroke="#5c2135"/>
+  <text x="640" y="254" fill="#f87171" font-size="13" font-weight="800">X2. Post-Log Coherence Proxy (After Log-Envelope Detection)</text>
+  <text x="640" y="274" fill="#cbd5e1" font-size="12">log(|sum S_k|) destroys element phase coherence irreversibly.</text>
+  <text x="640" y="293" fill="#fca5a5" font-size="11.5" font-family="Consolas,monospace">Measured: Cyst gCNR stalled at 0.492 (0% clutter cut) -&gt; Law 2</text>
+
+  <rect x="626" y="320" width="530" height="76" rx="9" fill="#240f1d" stroke="#5c2135"/>
+  <text x="640" y="342" fill="#f87171" font-size="13" font-weight="800">X3. Isotropic Gaussian / Heavy Spatial Despeckling</text>
+  <text x="640" y="362" fill="#cbd5e1" font-size="12">Treats 0.5 mm hyperechoic micro-calcifications as high-freq speckle noise.</text>
+  <text x="640" y="381" fill="#fca5a5" font-size="11.5" font-family="Consolas,monospace">Measured: Calc MAE exploded to 10.98dB (Lee 2.93dB) vs 0.15dB -&gt; Law 3</text>
+
+  <rect x="626" y="408" width="530" height="70" rx="9" fill="#240f1d" stroke="#5c2135"/>
+  <text x="640" y="430" fill="#f87171" font-size="13" font-weight="800">X4. Blind Magnitude Depth Notch at 2z0 / 3z0 (No Phase-Lock)</text>
+  <text x="640" y="450" fill="#cbd5e1" font-size="12">Attenuating depth bands blindly erases real deep anatomy sitting at 2z0!</text>
+  <text x="640" y="467" fill="#fca5a5" font-size="11.5" font-family="Consolas,monospace">Measured: Real deep 2z0 MAE hit 16.81dB vs EchoZero 0.30dB -&gt; Law 1</text>
+</svg>

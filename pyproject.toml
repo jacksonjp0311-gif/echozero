@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "echozero"
+version = "1.0.0"
+description = "Zero-neural-weight Active Phased-Array Ultrasound & Acoustic Reverberation Unfolding SDK (Pure NumPy, 0.0 MB PyTorch)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "James Jackson (@unifiedenergy11)" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23"]
+
+[project.scripts]
+echozero-py = "echozero.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]

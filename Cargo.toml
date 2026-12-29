@@ -1,0 +1,20 @@
+[package]
+name = "echozero"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-neural-weight Real-Time GPU Active Phased-Array Ultrasound & Acoustic Reverberation Unfolding Engine (DX12 / Vulkan / Metal / WebGPU)"
+
+[dependencies]
+wgpu = "23.0"
+pollster = "0.4"
+bytemuck = { version = "1.18", features = ["derive"] }
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+png = "0.17"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
